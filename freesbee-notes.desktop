@@ -1,0 +1,20 @@
+[Desktop Entry]
+Type=Application
+Name=Notes
+Name[pt_BR]=Notas
+GenericName=Note Taking
+GenericName[pt_BR]=Bloco de Notas
+Comment=Quick local Markdown notes with automatic saving
+Comment[pt_BR]=Notas rápidas locais em Markdown com salvamento automático
+Exec=freesbee-notes
+Icon=freesbee-notes
+Terminal=false
+Categories=Utility;TextEditor;
+Keywords=notes;memo;markdown;checklist;todo;pad;
+Keywords[pt_BR]=notas;anotações;lembrete;markdown;lista;bloco;
+Actions=new-note;
+
+[Desktop Action new-note]
+Name=New Note
+Name[pt_BR]=Nova Nota
+Exec=freesbee-notes --new
